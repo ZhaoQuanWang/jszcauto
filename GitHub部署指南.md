@@ -55,14 +55,13 @@
 
 ## DNS 生效后要做的最后一步
 
-DNS 记录添加后，回到 GitHub：
+GitHub 侧已全部设置完成：
 
-1. 仓库 → **Settings** → **Pages**
-2. Custom domain 确认是 `www.jszcauto.com`
-3. 等 DNS 生效（几分钟到几小时），勾选 **Enforce HTTPS**
-4. 打开 `https://www.jszcauto.com` 验证
+- Pages 地址已显示为 `https://www.jszcauto.com/`
+- **Enforce HTTPS 已开启**（已通过 GitHub API 打开）
+- Pages 状态为 `built`，直接指定 GitHub IP 访问返回 200
 
-> 我刚才查询时，GitHub 已把站点地址显示为 `http://www.jszcauto.com/`，但 HTTPS 还未强制开启——这是正常的，因为 DNS 记录还没指向 GitHub Pages。DNS 添加并生效后，GitHub 会自动签发证书，届时再打开 Enforce HTTPS 即可。
+> 如果你本机打开 `https://www.jszcauto.com` 暂时还是打不开，多半是本地 DNS / 代理缓存还没刷新。站点本身已经部署成功，稍后再试即可。
 
 临时测试地址（DNS 未生效时可用）：
 
