@@ -94,6 +94,7 @@ https://zhaoquanwang.github.io/jszcauto/
 - 所有列表图片都带 `loading="lazy"` 与 `decoding="async"`；Logo 和 Hero 图使用 `fetchPriority="high"`。
 - 已用真实 390px 手机视口验证：页面宽度 390，无横向滚动，页头、语言切换、菜单按钮、标题和按钮均完整显示。
 - 未引入任何外部字体或第三方脚本，JS/CSS gzip 后约 110 KB。
+- 默认语言为英文，手机和电脑完全一致；只有用户手动切换或链接带 `?lang=zh` 时才会显示中文。
 
 > 新增或替换图片时，建议继续用 WebP；车辆图控制在 900px 宽以内，公司/新闻图控制在 1280px 宽以内。
 
