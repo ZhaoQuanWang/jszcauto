@@ -55,9 +55,10 @@ export function Cars() {
                   alt={models[i] ?? `${current.name} ${i + 1}`}
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-40 transition-opacity md:opacity-0 md:group-hover:opacity-100" />
-                <span className="absolute bottom-3 left-3 rounded-lg bg-gold-500 px-3 py-1 text-brand-950 text-xs font-bold text-white md:translate-y-2 md:opacity-0 md:transition-all md:group-hover:translate-y-0 md:group-hover:opacity-100">
+                <span className="absolute bottom-3 left-3 rounded-lg bg-gold-500 px-3 py-1 text-xs font-bold text-brand-950 md:translate-y-2 md:opacity-0 md:transition-all md:group-hover:translate-y-0 md:group-hover:opacity-100">
                   {t.cars.view}
                 </span>
               </div>

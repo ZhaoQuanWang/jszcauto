@@ -14,7 +14,7 @@ export function Parts() {
           {parts.images.map((src, i) => (
             <div key={src} className="group overflow-hidden rounded-lg border border-slate-200 bg-white transition-colors hover:border-brand-500/50">
               <div className="aspect-[4/3] overflow-hidden">
-                <img src={src} alt={t.parts.items[i]?.name ?? '汽车配件'} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+                <img src={src} alt={t.parts.items[i]?.name ?? '汽车配件'} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async" />
               </div>
               <div className="p-5">
                 <h3 className="font-semibold text-slate-900">{t.parts.items[i]?.name ?? ''}</h3>

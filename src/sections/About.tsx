@@ -19,10 +19,10 @@ export function About() {
           <div className="relative pr-6 pb-6">
             <div className="grid grid-cols-2 gap-4">
               <div className="mt-10 aspect-[4/5] overflow-hidden rounded-xl border border-white bg-white shadow-xl shadow-brand-900/10">
-                <img src={about.images[0]} alt="公司展厅" className="h-full w-full object-cover" loading="lazy" />
+                <img src={about.images[0]} alt="公司展厅" className="h-full w-full object-cover" loading="lazy" decoding="async" />
               </div>
               <div className="aspect-[4/5] overflow-hidden rounded-xl border border-white bg-white shadow-xl shadow-brand-900/10">
-                <img src={about.images[1]} alt="车辆检测中心" className="h-full w-full object-cover" loading="lazy" />
+                <img src={about.images[1]} alt="车辆检测中心" className="h-full w-full object-cover" loading="lazy" decoding="async" />
               </div>
             </div>
             <div className="about-frame-tl absolute -left-1 top-4 h-20 w-20 rounded-tl-xl border-l-2 border-t-2 border-brand-400/60" aria-hidden="true" />

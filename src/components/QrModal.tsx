@@ -105,6 +105,7 @@ function QrModal({ activeId, onSelect, onShowAll, onClose }: ModalProps) {
               src={current.image}
               alt={current.label}
               className="mx-auto mt-6 w-full max-w-[520px] rounded-xl bg-white object-contain p-2 shadow-lg"
+              decoding="async"
             />
           </div>
         ) : (
@@ -129,6 +130,7 @@ function QrModal({ activeId, onSelect, onShowAll, onClose }: ModalProps) {
                     src={q.image}
                     alt={q.label}
                     className="aspect-square w-full max-w-[190px] rounded-lg bg-white object-contain p-1 shadow-sm transition-transform group-hover:scale-[1.03]"
+                    decoding="async"
                   />
                   <span className="mt-3 text-sm font-bold text-slate-900">{q.label}</span>
                 </button>

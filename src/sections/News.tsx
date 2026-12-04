@@ -15,7 +15,7 @@ export function News() {
           {news.map((item, i) => (
             <article key={i} className="group flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-white transition-all hover:-translate-y-1 hover:border-brand-500/50">
               <div className="aspect-[16/10] overflow-hidden">
-                <img src={item.image} alt="" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+                <img src={item.image} alt="" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" decoding="async" />
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-center gap-2 text-xs text-brand-500">

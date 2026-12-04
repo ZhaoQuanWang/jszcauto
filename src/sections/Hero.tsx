@@ -16,7 +16,7 @@ export function Hero() {
     <section id="home" className="relative flex min-h-[100svh] items-center overflow-hidden pt-20 lg:pt-24">
       {/* 背景大图：柔和铺底 */}
       <div
-        className="absolute inset-0 bg-cover bg-center opacity-[0.10]"
+        className="absolute inset-0 hidden bg-cover bg-center opacity-[0.10] md:block"
         style={{ backgroundImage: `url(${hero.images[0]})` }}
         aria-hidden="true"
       />
@@ -84,7 +84,16 @@ export function Hero() {
         <div className="relative hidden md:block">
           <div className="relative overflow-hidden rounded-2xl border border-white bg-white p-2 shadow-2xl shadow-brand-900/10">
             <div className="overflow-hidden rounded-xl">
-              <img src={hero.images[0]} alt="出口车辆展示" className="aspect-[5/4] w-full object-cover" fetchPriority="high" decoding="async" />
+              <picture>
+                <source media="(min-width: 768px)" srcSet={hero.images[0]} />
+                <img
+                  src={`${import.meta.env.BASE_URL}images/brand/pixel.webp`}
+                  alt="出口车辆展示"
+                  className="aspect-[5/4] w-full object-cover"
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </picture>
             </div>
           </div>
           <div className="hero-data-card absolute -bottom-5 -left-3 flex items-center gap-3 rounded-xl border border-brand-100 bg-white/95 px-4 py-3 shadow-xl shadow-brand-900/10 backdrop-blur md:-left-5 md:px-5 md:py-4 lg:-left-8">
