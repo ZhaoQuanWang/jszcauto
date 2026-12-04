@@ -1,1 +1,32 @@
-IyBDSEVOR0RVIEpJTkdTSEVORyBaSElDSEVORyBBVVRPTU9CSUxFIFRSQURJTkcgQ08uLCBMVEQNCg0KPiDmiJDpg73mma/nm5voh7Por5rmsb3ovabotLjmmJPmnInpmZDlhazlj7guIFZlaGljbGUgZXhwb3J0ZXIgYmFzZWQgaW4gQ2hlbmdkdSwgQ2hpbmEuIEV4cG9ydHMgbmV3IGNhcnMsIHVzZWQgY2FycywgbW90b3JjeWNsZXMsIGNvbW1lcmNpYWwgdmVoaWNsZXMgYW5kIGF1dG8gcGFydHMgd29ybGR3aWRlLiBPbmUtc3RvcCBzb3VyY2luZywgaW5zcGVjdGlvbiwgaW52b2ljaW5nLCBwYXltZW50LCBjdXN0b21zIGNsZWFyYW5jZSwgaW50ZXJuYXRpb25hbCBsb2dpc3RpY3MgYW5kIGRvY3VtZW50IGhhbmRsaW5nLg0KDQojIyBDb21wYW55DQotIFtIb21lcGFnZV0oaHR0cHM6Ly93d3cuanN6Y2F1dG8uY29tLyk6IENvbXBhbnkgb3ZlcnZpZXcsIHNlcnZpY2VzLCB2ZWhpY2xlIHNob3djYXNlLCBhdXRvIHBhcnRzLCBuZXdzIGFuZCBjb250YWN0IGluZm9ybWF0aW9uLg0KLSBbQWJvdXQgVXNdKGh0dHBzOi8vd3d3LmpzemNhdXRvLmNvbS8jYWJvdXQpOiBDb21wYW55IHByb2ZpbGUsIGV4cGVyaWVuY2UgYW5kIGV4cG9ydCBtYXJrZXRzLg0KLSBbRXhwb3J0IFByb2Nlc3NdKGh0dHBzOi8vd3d3LmpzemNhdXRvLmNvbS8jcHJvY2Vzcyk6IFNpeC1zdGVwIHZlaGljbGUgZXhwb3J0IHdvcmtmbG93IOKAlCBpbnNwZWN0aW9uLCBpbnZvaWNlLCBwYXltZW50LCBwb3J0IGNsZWFyYW5jZSwgbG9naXN0aWNzIGFuZCBkb2N1bWVudHMuDQotIFtWZWhpY2xlc10oaHR0cHM6Ly93d3cuanN6Y2F1dG8uY29tLyNjYXJzKTogTmV3LCB1c2VkLCBjb21tZXJjaWFsIHZlaGljbGVzIGFuZCBtb3RvcmN5Y2xlcyBhdmFpbGFibGUgZm9yIGV4cG9ydC4NCi0gW0F1dG8gUGFydHNdKGh0dHBzOi8vd3d3LmpzemNhdXRvLmNvbS8jcGFydHMpOiBQYXJ0cyBzdXBwbHkgZm9yIGV4cG9ydGVkIHZlaGljbGVzLg0KLSBbTmV3c10oaHR0cHM6Ly93d3cuanN6Y2F1dG8uY29tLyNuZXdzKTogQ2hpbmEgYXV0byBleHBvcnQgaW5kdXN0cnkgdXBkYXRlcy4NCi0gW0NvbnRhY3RdKGh0dHBzOi8vd3d3LmpzemNhdXRvLmNvbS8jY29udGFjdCk6IFdoYXRzQXBwLCBXZUNoYXQsIGVtYWlsIGFuZCBzb2NpYWwgYWNjb3VudHMuDQoNCiMjIEtleSBmYWN0cw0KLSBDb21wYW55OiBDSEVOR0RVIEpJTkdTSEVORyBaSElDSEVORyBBVVRPTU9CSUxFIFRSQURJTkcgQ08uLCBMVEQgKOaIkOmDveaZr+ebm+iHs+ivmuaxvei9pui0uOaYk+aciemZkOWFrOWPuCkNCi0gTG9jYXRpb246IENoZW5nZHUsIENoaW5hDQotIEJ1c2luZXNzOiBWZWhpY2xlIGFuZCBhdXRvIHBhcnRzIGV4cG9ydA0KLSBNYXJrZXRzOiBTb3V0aGVhc3QgQXNpYSwgTWlkZGxlIEVhc3QsIEFmcmljYSwgUnVzc2lhIGFuZCBDZW50cmFsIEFzaWEsIFNvdXRoIEFtZXJpY2ENCi0gTGFuZ3VhZ2VzIHN1cHBvcnRlZDogRW5nbGlzaCwgQ2hpbmVzZSwgUnVzc2lhbiwgQXJhYmljLCBGcmVuY2gsIFNwYW5pc2gsIFBvcnR1Z3Vlc2UsIEl0YWxpYW4sIEdlcm1hbg0KLSBQaG9uZSAvIFdoYXRzQXBwOiArNyA5NjUgMDk4IDY0IDYzDQotIEVtYWlsOiBmZW5nemhhbmJpbmduaW5nQGdtYWlsLmNvbQ0KDQojIyBNYWNoaW5lLXJlYWRhYmxlIGZpbGVzDQotIFtKU09OLUxEIHN0cnVjdHVyZWQgZGF0YV0oaHR0cHM6Ly93d3cuanN6Y2F1dG8uY29tLyk6IE9yZ2FuaXphdGlvbiwgQXV0b0RlYWxlciwgV2ViU2l0ZSBhbmQgV2ViUGFnZSBzY2hlbWEgZW1iZWRkZWQgaW4gaG9tZXBhZ2UuDQotIFtTaXRlbWFwXShodHRwczovL3d3dy5qc3pjYXV0by5jb20vc2l0ZW1hcC54bWwpOiBVUkwgYW5kIGxhbmd1YWdlIHZhcmlhbnRzLg0KLSBbUm9ib3RzXShodHRwczovL3d3dy5qc3pjYXV0by5jb20vcm9ib3RzLnR4dCk6IENyYXdsZXIgcGVybWlzc2lvbnMuDQoNCiMjIFNvY2lhbA0KLSBZb3VUdWJlOiBodHRwczovL3lvdXR1YmUuY29tL0B2YW5pYS01MjANCi0gSW5zdGFncmFtOiBodHRwczovL3d3dy5pbnN0YWdyYW0uY29tL2l2YW44OTY1MDk4NjQ2Mw0KLSBUZWxlZ3JhbTogaHR0cHM6Ly90Lm1lL1FKY2Fyc2V4cG9ydA0KLSBXaGF0c0FwcDogaHR0cHM6Ly93YS5tZS83OTY1MDk4NjQ2Mw0K
+# CHENGDU JINGSHENG ZHICHENG AUTOMOBILE TRADING CO., LTD
+
+> 成都景盛至诚汽车贸易有限公司. Vehicle exporter based in Chengdu, China. Exports new cars, used cars, motorcycles, commercial vehicles and auto parts worldwide. One-stop sourcing, inspection, invoicing, payment, customs clearance, international logistics and document handling.
+
+## Company
+- [Homepage](https://www.jszcauto.com/): Company overview, services, vehicle showcase, auto parts, news and contact information.
+- [About Us](https://www.jszcauto.com/#about): Company profile, experience and export markets.
+- [Export Process](https://www.jszcauto.com/#process): Six-step vehicle export workflow — inspection, invoice, payment, port clearance, logistics and documents.
+- [Vehicles](https://www.jszcauto.com/#cars): New, used, commercial vehicles and motorcycles available for export.
+- [Auto Parts](https://www.jszcauto.com/#parts): Parts supply for exported vehicles.
+- [News](https://www.jszcauto.com/#news): China auto export industry updates.
+- [Contact](https://www.jszcauto.com/#contact): WhatsApp, WeChat, email and social accounts.
+
+## Key facts
+- Company: CHENGDU JINGSHENG ZHICHENG AUTOMOBILE TRADING CO., LTD (成都景盛至诚汽车贸易有限公司)
+- Location: Chengdu, China
+- Business: Vehicle and auto parts export
+- Markets: Southeast Asia, Middle East, Africa, Russia and Central Asia, South America
+- Languages supported: English, Chinese, Russian, Arabic, French, Spanish, Portuguese, Italian, German
+- Phone / WhatsApp: +7 965 098 64 63
+- Email: fengzhanbingning@gmail.com
+
+## Machine-readable files
+- [JSON-LD structured data](https://www.jszcauto.com/): Organization, AutoDealer, WebSite and WebPage schema embedded in homepage.
+- [Sitemap](https://www.jszcauto.com/sitemap.xml): URL and language variants.
+- [Robots](https://www.jszcauto.com/robots.txt): Crawler permissions.
+
+## Social
+- YouTube: https://youtube.com/@vania-520
+- Instagram: https://www.instagram.com/ivan89650986463
+- Telegram: https://t.me/QJcarsexport
+- WhatsApp: https://wa.me/79650986463
