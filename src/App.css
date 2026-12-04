@@ -1,0 +1,28 @@
+/* 网站专用样式（全局基础样式在 index.css） */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+@media (min-width: 1024px) {
+  html { scroll-padding-top: 104px; }
+}
+
+::selection {
+  background: rgba(207, 157, 60, 0.35);
+  color: #fff;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #162f3e;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f5a73;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cf9d3c;
+}

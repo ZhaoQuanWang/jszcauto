@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 204 46% 25%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 204 35% 95%;
+    --secondary-foreground: 204 46% 25%;
+    --muted: 204 30% 95%;
+    --muted-foreground: 204 15% 42%;
+    --accent: 39 61% 52%;
+    --accent-foreground: 204 49% 17%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 204 24% 88%;
+    --input: 204 24% 88%;
+    --ring: 204 46% 25%;
+    --radius: 0.625rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply overflow-x-hidden bg-[#f3f7fa] text-slate-800 antialiased;
+    font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+  @media (min-width: 1024px) {
+    html { scroll-padding-top: 104px; }
+  }
+  ::selection {
+    background: rgba(38, 54, 69, 0.25);
+    color: #172f3e;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #edf2f5;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #b9ccd6;
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2f5a73;
+  }
+}
+
+/* 阿拉伯语 RTL：阿拉伯文使用更适合的字号与行高，并修正部分装饰方向 */
+:root[dir='rtl'] body {
+  font-family: 'Noto Sans Arabic', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+:root[dir='rtl'] .hero-data-card {
+  left: auto;
+  right: -2rem;
+}
+:root[dir='rtl'] .hero-cert {
+  right: auto;
+  left: -1rem;
+}
+:root[dir='rtl'] .header-brand-divider {
+  border-left: 0;
+  border-right: 1px solid #dce5ea;
+  padding-left: 0;
+  padding-right: 0.75rem;
+}
+:root[dir='rtl'] .lang-dropdown {
+  left: auto;
+  right: 0;
+}
+:root[dir='rtl'] .about-frame-tl {
+  left: auto;
+  right: -0.25rem;
+  border-left: 0;
+  border-right: 2px solid rgba(47, 90, 115, 0.55);
+  border-radius: 0 0.75rem 0 0;
+}
+:root[dir='rtl'] .about-frame-br {
+  right: auto;
+  left: -0.25rem;
+  border-right: 0;
+  border-left: 2px solid rgba(47, 90, 115, 0.55);
+  border-radius: 0.75rem 0 0 0;
+}
