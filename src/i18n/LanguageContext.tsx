@@ -38,6 +38,18 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     const rtl = languages.find((l) => l.code === lang)?.rtl ?? false
     document.documentElement.lang = lang
     document.documentElement.dir = rtl ? 'rtl' : 'ltr'
+    // 搜索摘要跟随语言：切换语言时同步更新 meta description 与 Open Graph 描述
+    try {
+      const prefix = lang === 'zh' ? brand.shortName : brand.nameEnShort
+      const desc = `${prefix} — ${translations[lang].brand.description}`
+      const setMeta = (selector: string, attr: 'name' | 'property') => {
+        const el = document.querySelector<HTMLMetaElement>(`meta[${attr}="${selector}"]`)
+        if (el) el.content = desc
+      }
+      setMeta('description', 'name')
+      setMeta('og:description', 'property')
+      setMeta('twitter:description', 'name')
+    } catch { /* ignore */ }
     // 浏览器标签标题跟随语言：中文页用中文公司全称，其余语言一律用英文公司全称
     document.title = `${lang === 'zh' ? brand.nameZh : brand.nameEn} · ${translations[lang].brand.slogan}`
     // 同步 URL 参数，方便分享指定语言版本的链接
