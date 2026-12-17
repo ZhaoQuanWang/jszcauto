@@ -14,8 +14,8 @@ import fs0 from 'node:fs'
 const attribution = fs0.existsSync('scripts/image-attribution.json')
   ? JSON.parse(fs0.readFileSync('scripts/image-attribution.json', 'utf8')) : {}
 
-// Node 直接 import TS（--experimental-strip-types 在本项目 Node 22 默认可用）
-const { products, categoryMeta } = await import('../src/data/products.ts')
+// 使用由 export-products.mjs 擦除类型后生成的纯 JS 副本，兼容 Actions 的 Node 20
+const { products, categoryMeta } = await import('./products-data.mjs')
 
 const dist = path.resolve('dist')
 const codes = Object.keys(pui)
