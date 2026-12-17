@@ -12,6 +12,7 @@ const navKeys: { key: keyof Dict['nav']; href: string }[] = [
   { key: 'process', href: '#process' },
   { key: 'cars', href: '#cars' },
   { key: 'parts', href: '#parts' },
+  { key: 'tools', href: '#tools' },
   { key: 'news', href: '#news' },
   { key: 'contact', href: '#contact' },
 ]
